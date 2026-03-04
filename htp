@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grace Gallery | Timeless Elegance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <nav class="flex justify-between items-center p-6 bg-white shadow-sm sticky top-0 z-50">
+        <div class="text-2xl font-bold tracking-widest uppercase">Grace Gallery</div>
+        <div class="space-x-8 hidden md:flex text-sm uppercase tracking-wider">
+            <a href="#" class="hover:text-amber-600 transition">Collections</a>
+            <a href="#" class="hover:text-amber-600 transition">Our Story</a>
+            <a href="#" class="hover:text-amber-600 transition">Contact</a>
+        </div>
+    </nav>
+
+    <header class="relative h-[80vh] flex items-center justify-center text-center bg-stone-200">
+        <div class="z-10 px-4">
+            <h1 class="text-5xl md:text-7xl mb-4 italic">Refined Radiance</h1>
+            <p class="text-lg md:text-xl font-light mb-8 max-w-lg mx-auto">Discover handcrafted pieces designed to celebrate life's most beautiful moments.</p>
+            <a href="#shop" class="border border-stone-900 px-8 py-3 uppercase text-sm tracking-widest hover:bg-stone-900 hover:text-white transition">Explore Collection</a>
+        </div>
+    </header>
+
+    <section id="shop" class="max-w-7xl mx-auto py-20 px-6">
+        <h2 class="text-3xl text-center mb-16">Signature Pieces</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <div class="group cursor-pointer">
+                <div class="aspect-[3/4] bg-stone-200 mb-4 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1515562141207-7a88fb7ce338?auto=format&fit=crop&w=800&q=80" alt="Diamond Ring" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl">The Ethereal Diamond</h3>
+                <p class="text-stone-500">$1,200</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="aspect-[3/4] bg-stone-200 mb-4 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=800&q=80" alt="Gold Necklace" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl">Golden Hour Pendant</h3>
+                <p class="text-stone-500">$850</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="aspect-[3/4] bg-stone-200 mb-4 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1635767791024-e2907481ff2a?auto=format&fit=crop&w=800&q=80" alt="Pearl Earrings" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h3 class="text-xl">Luna Pearl Drops</h3>
+                <p class="text-stone-500">$450</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-900 text-stone-400 py-12 px-6 text-center">
+        <p class="text-white mb-4 uppercase tracking-[0.2em]">Grace Gallery</p>
+        <p class="text-sm">© 2026 Grace Gallery. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
